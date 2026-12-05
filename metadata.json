@@ -1,0 +1,6 @@
+{
+  "name": "LAYAR — Streaming Film & Serial",
+  "description": "Platform web dan aplikasi streaming sinematik untuk film, serial original, dan dokumenter pilihan dalam kualitas 4K HDR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
